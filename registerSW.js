@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/korvoca-demo/sw.js', { scope: '/korvoca-demo/' })})}
